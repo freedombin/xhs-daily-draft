@@ -1,0 +1,14 @@
+# 运行产物与本机状态（不入库）
+logs/
+drafts/
+*.log
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# 凭据与本机配置
+.env
+.env.*
+config.local.json
